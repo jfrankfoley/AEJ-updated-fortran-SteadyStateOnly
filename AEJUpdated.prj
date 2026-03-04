@@ -1,0 +1,141 @@
+{
+  "Root":{
+    "Folders":[],
+    "Name":"+AEJUpdated (target.exe)",
+    "Files":[{
+        "filename":".\\AGGREGATE.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\ALLOCATION.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\CALIBRATE.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\DISTRIBUTION.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\EVALUATE.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\FUNCTIONS.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\GLOBALS.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\GRID.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\HOUSEHOLD.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\INI_SS.txt",
+        "enabled":"1"
+      },{
+        "filename":".\\INITIAL.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\INPUT_eff.txt",
+        "enabled":"1"
+      },{
+        "filename":".\\INPUT_expenditures_SM.txt",
+        "enabled":"1"
+      },{
+        "filename":".\\INPUT_health_TR.txt",
+        "enabled":"1"
+      },{
+        "filename":".\\INPUT_survH0.txt",
+        "enabled":"1"
+      },{
+        "filename":".\\INPUT_survH1.txt",
+        "enabled":"1"
+      },{
+        "filename":".\\MAIN.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\Makefile.Macro",
+        "enabled":"1"
+      },{
+        "filename":".\\NUMERICAL_LIBRARIES.f90",
+        "enabled":"1"
+      },{
+        "filename":".\\OUT_SS_log.txt",
+        "enabled":"1"
+      },{
+        "filename":".\\PARAMS.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\SEARCH_B.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\SEARCH_C.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\SEARCH_L.F90",
+        "enabled":"1"
+      },{
+        "filename":".\\SEARCH_VINT.F90",
+        "enabled":"1"
+      }]
+  },
+  "Name":"AEJUpdated (target.exe)",
+  "Options":{
+    "Compiler Options":{
+      "Fortran Flags":"",
+      "Resource Flags":"",
+      "Link Flags":"",
+      "C Flags":""
+    },
+    "Architecture":1,
+    "Type":0,
+    "Revision":2,
+    "Windows GUI":0,
+    "File Options":{
+      "Library Directories":["Default Add-On Directory"],
+      "Build Directory":"build",
+      "Module Directory":"modules",
+      "Include Directories":["Default Add-On Include Directory"]
+    },
+    "Target":"target.exe",
+    "Fortran Options":{
+      "Floating Point Exception Trap":0,
+      "Initialize Variables to Zero":"false",
+      "Use C Preprocessor":"false",
+      "Runtime Diagnostics":"false",
+      "Cray Pointers":"false",
+      "Disable Floating Point Exception Warnings":0,
+      "Enable OpenMP":"false",
+      "Enable Coarrays":"false",
+      "Default Double for Real":"false"
+    },
+    "Code Generation Options":{
+      "CPU Specific":"false",
+      "Processor":"generic",
+      "Aggressive Loops":"false",
+      "Debugging":"true",
+      "Optimization Mode":0,
+      "Profiling":"false",
+      "Link Time Optimization":"false"
+    },
+    "Build Dependencies":1,
+    "Launch Options":{
+      "Working Directory":"",
+      "Launch Using MPI":"false",
+      "Keep Console":"true",
+      "External Console":"false",
+      "Command Line Arguments":"",
+      "Build Before Launch":"true"
+    },
+    "Build Options":{
+      "Auto Management":"true",
+      "Makefile":"Makefile.AEJUpdated",
+      "Auto Makefile":"true"
+    },
+    "Linker Options":{
+      "Static Linking Mode":7,
+      "Link MPI Library":"false",
+      "Link LAPACK":0
+    }
+  }
+}
